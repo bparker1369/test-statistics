@@ -17,7 +17,9 @@ public class TestStatistics {
                 min = scores[i];
             }
         }
-        System.out.println(total);
+
+        double average = (double) total / scores.length;
+        System.out.println(average);
         System.out.println(max);
         System.out.println(min);
     }
